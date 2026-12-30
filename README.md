@@ -1,6 +1,6 @@
 # Gains
 
-A private gym tracker for gaining muscle and losing weight. Log each set in a tap or two, see your progress, and get told when to lift heavier.
+A private gym tracker for gaining muscle and losing weight. Type an exercise, set your sets and reps, and log it, see your progress, and get told when to lift heavier.
 
 **[Open App](https://einst3inm.github.io/GymTracker/)** · **[Download App](https://github.com/Einst3inm/GymTracker/releases/latest/download/gains.html)**
 
@@ -8,12 +8,13 @@ This site's suggestions run on a function originally coded in [Python](https://g
 
 ## What it does
 
-- Shows one exercise at a time, already filled in from last time, with one big button to log it and a rest timer that starts by itself
+- Finds any of about 100 exercises as you type, or adds your own, then logs sets and reps with + and − and one button
+- Fills in what you did last time, and starts a small rest timer when you log a set
 - Suggests your next weight from your last three sessions, kept to the American College of Sports Medicine's 2 to 10% rule
 - Charts your estimated one-rep max, top weight, records and workout days
 - Compares what you lift with animals, cars and whales
 - Tracks weight, chest and waist
-- Sends workouts and weight to Apple Health through an iPhone Shortcut (steps are in the app, under How it works)
+- Sends workouts and weight to Apple Health through a shortcut your iPhone can build from a description (it's in the app, under How it works)
 
 ## Privacy
 
