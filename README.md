@@ -10,6 +10,9 @@ This site's suggestions run on a function originally coded in [Python](https://g
 
 - Finds any of about 100 exercises as you type, or adds your own, then logs sets and reps with + and − and one button
 - Fills in what you did last time, and starts a small rest timer when you log a set
+- Shows what you lifted each week on Saturday evening, with a photo of something that weighs as much
+- Takes the weight on one side of a bar and works out the total
+- Shows weekly sets for every muscle an exercise works, and downloads your sets as a spreadsheet
 - Suggests your next weight from your last three sessions, kept to the American College of Sports Medicine's 2 to 10% rule
 - Charts your estimated one-rep max, top weight, records and workout days
 - Compares what you lift with animals, cars and whales
@@ -39,6 +42,6 @@ Gains is part of a family of 9 apps with simple uses.
 - `index.html`: the whole app
 - `manifest.webmanifest`, `sw.js` and the icons: let it install and open offline
 
-The font is Plus Jakarta Sans, under the SIL Open Font License. Its copyright notice and licence are at the top of `index.html`.
+The font is Plus Jakarta Sans, under the SIL Open Font License. Its copyright notice and licence are at the top of `index.html`. The photos in Your week are from Wikimedia Commons, Pexels and Unsplash. How it works lists each photographer and licence.
 
 For education, not medical or training advice.
