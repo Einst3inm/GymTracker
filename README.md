@@ -9,6 +9,7 @@ This site's suggestions run on a function originally coded in [Python](https://g
 ## What it does
 
 - Finds any of about 100 exercises as you type, or adds your own, then logs sets and reps with + and − and one button
+- Keeps your favorite exercises at the top of the lists
 - Fills in what you did last time, and starts a small rest timer when you log a set
 - Shows what you lifted each week on Saturday evening, with a photo of something that weighs as much
 - Gives gold and silver badges for new personal records, and keeps them all in Progress
@@ -16,7 +17,7 @@ This site's suggestions run on a function originally coded in [Python](https://g
 - Shows weekly sets for every muscle an exercise works, and downloads your sets as a spreadsheet
 - Suggests your next weight from your last three sessions, kept to the American College of Sports Medicine's 2 to 10% rule
 - Charts your estimated one-rep max, top weight, records and workout days
-- Compares what you lift with animals, cars and whales
+- Compares what you lift with your own weight, taxis, rockets, elephants and the Eiffel Tower
 - Tracks weight, chest and waist
 - Sends workouts, weight and waist to Apple Health through small shortcuts (it's in the app, under How it works)
 
