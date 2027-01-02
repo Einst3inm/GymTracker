@@ -12,6 +12,7 @@ This site's suggestions run on a function originally coded in [Python](https://g
 - Keeps your favorite exercises at the top of the lists
 - Fills in what you did last time, and starts a small rest timer when you log a set
 - Shows what you lifted each week on Saturday evening, with a photo of something that weighs as much
+- Shares your week as a picture, without your weight
 - Gives gold and silver badges for new personal records, and keeps them all in Progress
 - Takes the weight on one side of a bar and works out the total
 - Shows weekly sets for every muscle an exercise works, and downloads your sets as a spreadsheet
